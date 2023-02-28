@@ -1,1 +1,9 @@
-Materials go in the Materials folder
+* Animations
+* Materials
+* Textures
+* Prefabs
+* Scripts
+* Settings
+* UI
+* Audio
+  * Sounds
