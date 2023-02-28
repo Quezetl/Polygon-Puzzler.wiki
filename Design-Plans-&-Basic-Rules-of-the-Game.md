@@ -1,5 +1,3 @@
-### Here's what the game will have:
-
 * Four shapes
   * Circle
   * Square
